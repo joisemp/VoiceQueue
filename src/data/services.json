@@ -1,0 +1,17 @@
+[
+  {
+    "id": "blood-test",
+    "name": "Blood test",
+    "aliases": ["blood", "blood test", "bloodtest", "khoon", "bloood", "blood tests"]
+  },
+  {
+    "id": "xray",
+    "name": "X-ray",
+    "aliases": ["xray", "x-ray", "x ray", "exray", "x rays"]
+  },
+  {
+    "id": "consultation",
+    "name": "Consultation",
+    "aliases": ["consult", "consultation", "doctor", "checkup", "check up", "doctor visit"]
+  }
+]

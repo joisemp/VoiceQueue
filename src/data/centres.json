@@ -1,0 +1,35 @@
+[
+  {
+    "id": "sri-lab",
+    "name": "Sri Lab",
+    "aliases": ["sri lab", "shree lab", "sree lab", "srilab", "sri labs"],
+    "type": "diagnostic",
+    "distanceKm": 1.2,
+    "waitMinutes": 25,
+    "peopleAhead": 8,
+    "area": "Indiranagar",
+    "address": "100 Feet Road, Indiranagar"
+  },
+  {
+    "id": "apollo-diag",
+    "name": "Apollo Diagnostics",
+    "aliases": ["apollo", "apollo diagnostics", "apollo lab", "apolo"],
+    "type": "diagnostic",
+    "distanceKm": 2.4,
+    "waitMinutes": 40,
+    "peopleAhead": 12,
+    "area": "Koramangala",
+    "address": "80 Feet Road, Koramangala"
+  },
+  {
+    "id": "city-care",
+    "name": "City Care Clinic",
+    "aliases": ["city care", "citycare", "city clinic", "care clinic"],
+    "type": "clinic",
+    "distanceKm": 0.8,
+    "waitMinutes": 15,
+    "peopleAhead": 5,
+    "area": "Jayanagar",
+    "address": "4th Block, Jayanagar"
+  }
+]

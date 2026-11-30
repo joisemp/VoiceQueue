@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 98%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 173 58% 28%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 40 20% 93%;
+    --secondary-foreground: 222 47% 11%;
+    --muted: 40 15% 94%;
+    --muted-foreground: 215 16% 35%;
+    --accent: 28 80% 52%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 40 12% 86%;
+    --input: 40 12% 86%;
+    --ring: 173 58% 28%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 222 40% 8%;
+    --foreground: 40 20% 96%;
+    --card: 222 35% 12%;
+    --card-foreground: 40 20% 96%;
+    --popover: 222 35% 12%;
+    --popover-foreground: 40 20% 96%;
+    --primary: 168 55% 42%;
+    --primary-foreground: 222 40% 8%;
+    --secondary: 222 25% 18%;
+    --secondary-foreground: 40 20% 96%;
+    --muted: 222 25% 16%;
+    --muted-foreground: 215 15% 70%;
+    --accent: 28 75% 48%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 222 20% 22%;
+    --input: 222 20% 22%;
+    --ring: 168 55% 42%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "Segoe UI", "Noto Sans", "Noto Sans Devanagari", "Noto Sans Tamil",
+      "Noto Sans Kannada", system-ui, sans-serif;
+    min-height: 100dvh;
+  }
+
+  #root {
+    min-height: 100dvh;
+  }
+}
