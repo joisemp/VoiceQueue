@@ -83,9 +83,19 @@ npm test
 - Microphone / geolocation require localhost or HTTPS
 - Best experience in Chromium-based browsers
 
-## Live demo
+## Deploy (Railway)
 
-_Coming soon — add your deployed HTTPS link here._
+On every GitHub **Release**, CI builds and pushes an image to GHCR:
+
+`ghcr.io/joisemp/voicequeue:latest` (also tagged with the release version)
+
+1. Create a [GitHub Release](https://github.com/joisemp/VoiceQueue/releases/new) (e.g. `v1.0.0`) and wait for the **Publish Docker image** workflow to finish.
+2. In the package settings on GitHub, set the `voicequeue` package visibility to **Public** (first time only), or connect Railway with a GitHub token that can read packages.
+3. In [Railway](https://railway.com): **New** → **Docker Image** → `ghcr.io/joisemp/voicequeue:latest`.
+4. Set the service port to **80** (nginx inside the image).
+5. Redeploy after each new release to pick up `:latest`, or pin a version tag such as `:1.0.0`.
+
+> Hosted demos need **HTTPS** for microphone access in Chrome.
 
 ## License
 
